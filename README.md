@@ -1,62 +1,94 @@
-FLIPSHIFT — Gravity Glitch Runner
-A fast-paced HTML5 arcade runner where gravity is optional. Switch between the floor and ceiling, dodge hazards, collect data shards, and try to beat your personal best.
-> **Game status:** Browser game prototype. The public GitHub Pages link becomes playable after Pages is enabled and its first deployment succeeds.
-Play
-Browser build: https://saurabh04-lab.github.io/flipshift-game/
-If the link is not live yet, enable GitHub Pages in the repository settings:
-Open Settings → Pages.
-Set Source to Deploy from a branch.
-Select branch `main` and folder `/(root)`.
-Save and wait for the deployment to complete.
-About the game
-You control a small robot running through a futuristic, glitching city. The robot moves forward automatically. Your job is to flip gravity at the right moment, moving between the floor and ceiling to avoid incoming hazards.
-Collect glowing data shards to increase your score. Look out for shield pickups, which provide temporary protection. The run gets faster over time, so timing and quick reactions become increasingly important.
-How to play
-Action	Control
-Start a run	Click START RUN, press Enter, or press Space / ↑ from the title screen
-Flip gravity	Space, ↑, or W
-Flip gravity on touch devices	Tap the game canvas
-Pause / resume	P
-Resume from the pause screen	Click RESUME, or press P / Enter
-Restart after a run	Click TRY AGAIN, or press Enter
-Toggle sound	Click SOUND: ON/OFF
-Features
-Gravity switching between the floor and ceiling.
-Three lives per run.
-Multiple hazards, including saws, gates, and spikes.
-Warning pulses before hazards approach.
-Collectible data shards that add bonus points.
-Shield pickups that absorb a hit while active.
-Increasing game speed as the run continues.
-Score, shard, lives, and personal-best displays.
-Synthesized sound effects with an on-screen sound toggle.
-Responsive layout with keyboard, mouse, and touch input.
-Automatic pause when the browser tab is hidden.
-Run locally
-No build step, package manager, or external library is required.
-Download or clone this repository.
-Keep `index.html` and `game.js` in the same directory.
-Open `index.html` in a modern web browser.
-Repository structure:
+# FLIPSHIFT
+
+### Gravity Glitch Runner
+
+A fast-paced HTML5 arcade runner set in a futuristic, glitching city. Switch gravity between the floor and ceiling, dodge incoming hazards, collect data shards, and see how long you can survive.
+
+<p align="center">
+  <a href="https://saurabh04-lab.github.io/flipshift-game/">▶ Play FLIPSHIFT</a>
+</p>
+
+## About the Game
+
+You control a small robot that runs forward automatically. Your job is to flip gravity at the right moment to move between the floor and ceiling and avoid approaching obstacles.
+
+Collect glowing data shards to increase your score. Pick up temporary shields to absorb a hit, and react quickly as the game gets faster over time.
+
+## How to Play
+
+| Action | Controls |
+| --- | --- |
+| Start a run | Click **Start Run**, or press **Enter** / **Space** on the title screen |
+| Flip gravity | **Space**, **↑**, or **W** |
+| Touch control | Tap the game area |
+| Pause or resume | **P** |
+| Restart after a run | Click **Try Again**, or press **Enter** |
+| Toggle sound | Use the in-game sound button |
+
+## Features
+
+- One-button-style gravity switching between the floor and ceiling.
+- Three lives per run.
+- Hazards such as saws, gates, and spikes.
+- Visual warning cues before hazards approach.
+- Collectible data shards and score tracking.
+- Temporary shield pickups.
+- Difficulty and game speed increase over time.
+- Personal-best score display.
+- Synthesized sound effects with an in-game sound toggle.
+- Responsive controls for keyboard, mouse, and touch devices.
+- Automatic pause when the browser tab is hidden.
+
+## Play in Your Browser
+
+Open the game using the link below:
+
+**[Play FLIPSHIFT](https://saurabh04-lab.github.io/flipshift-game/)**
+
+If the page is not available yet, enable GitHub Pages for this repository:
+
+1. Open the repository's **Settings → Pages**.
+2. Under **Build and deployment**, choose **Deploy from a branch**.
+3. Select the **`main`** branch and the **`/(root)`** folder.
+4. Click **Save** and wait for the deployment to finish.
+
+## Run Locally
+
+The project does not require a build step, package manager, or external library.
+
+1. Download or clone this repository.
+2. Keep `index.html` and `game.js` in the same folder.
+3. Open `index.html` in a modern web browser.
+
+### Project Structure
+
 ```text
 flipshift-game/
-├── index.html   # Page structure, interface, and styles
-├── game.js      # Game loop, input, physics, scoring, and rendering
+├── index.html   # Game page, interface, and styles
+├── game.js      # Game logic, controls, physics, and rendering
 └── README.md    # Project documentation
 ```
-You can also serve the directory with any static HTTP server. The game is designed to run as a static browser project.
-Built with
-HTML5
-CSS
-JavaScript (Vanilla JS)
-HTML Canvas API
-Web Audio API for synthesized sound effects
-No external game engine or third-party runtime library is used.
-Notes
-The personal-best score is saved in the browser using `localStorage`. It is local to that browser and device; it is not an online leaderboard.
-Sound playback may depend on browser interaction and audio policies.
-For the best experience, use an up-to-date desktop or mobile browser.
-Credits
-Created by Saurabh Mehta.
+
+## Built With
+
+- HTML5
+- CSS
+- Vanilla JavaScript
+- HTML Canvas API
+- Web Audio API
+
+No external game engine or third-party runtime library is required.
+
+## Notes
+
+- Your personal-best score is stored locally in the browser. It is not an online leaderboard and does not sync between devices.
+- Your browser may require a user interaction before it allows sound to play.
+- For the best experience, use an up-to-date desktop or mobile browser.
+
+## Credits
+
+Created by **Saurabh Mehta**.
+
 ---
-Have fun, watch the warning glow, and keep flipping!
+
+Thanks for playing. Watch the warning cues, time your flips, and beat your best run!
